@@ -1,0 +1,53 @@
+{
+ "id": "w270",
+ "repo": "hannyaharamittashingyo",
+ "repository": "https://github.com/boku-kai/hannyaharamittashingyo",
+ "title": "般若波羅蜜多心経",
+ "writer": "欧陽詢",
+ "script": "楷書",
+ "era": "唐",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Prajnyaapaaramitaa_Hridaya_by_Ouyang_Xun.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Prajnyaapaaramitaa_Hridaya_by_Ouyang_Xun.jpg",
+   "width": 2517,
+   "height": 1462,
+   "license": "Public domain",
+   "artist": "Ouyang Xun",
+   "credit": "http://203.64.159.11/richman/plogxx/gallery/2/%E6%AD%90%E9%99%BD%E8%A9%A2_%E5%BF%83%E7%B6%93.jpg",
+   "description": "​歐陽詢(557-641年)書寫《般若波羅蜜多心經》。本帖落款為貞觀九年書寫，而此版本的心經是玄奘於貞觀二十三年翻譯的，所以應該是後人用歐陽詢書寫的字綴集而成。",
+   "date": "0635"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w270",
+   "title": "般若波羅蜜多心経 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Prajnyaapaaramitaa_Hridaya_by_Ouyang_Xun.jpg",
+   "credit": "Wikimedia Commons 「Prajnyaapaaramitaa Hridaya by Ouyang Xun.jpg」 Ouyang Xun / Public domain",
+   "frames": [
+    {
+     "file": "books/cm-w270/images/001.jpg",
+     "thumb": "books/cm-w270/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 2517,
+     "height": 1462,
+     "rect": [
+      0,
+      0,
+      2517,
+      1462
+     ]
+    }
+   ]
+  }
+ ]
+}
